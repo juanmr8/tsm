@@ -1,26 +1,70 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-border: oklch(0.9 0 0);
+  --color-muted-foreground: oklch(0.55 0 0);
+  --color-foreground: oklch(0.2 0 0);
+  --color-primary: oklch(0.5 0.2 250);
+  --color-bg-light: oklch(0.98 0 0);
+  --color-bg-accent: oklch(0.95 0.02 100);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Neubrutalist styling */
+.neubrutalist-prose {
+  @apply bg-white;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.neubrutalist-prose h2 {
+  @apply text-[24px] font-black mb-6 mt-12;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.neubrutalist-prose h2:first-of-type {
+  @apply mt-0;
 }
+
+.neubrutalist-prose h3 {
+  @apply text-2xl font-bold mb-4 mt-8;
+}
+
+.neubrutalist-prose p {
+  @apply mb-4 text-lg leading-relaxed;
+}
+
+.neubrutalist-prose ul,
+.neubrutalist-prose ol {
+  @apply mb-6;
+  list-style: none;
+  padding-left: 0;
+}
+
+.neubrutalist-prose li {
+  @apply mb-2 text-lg;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.neubrutalist-prose li::before {
+  content: "•";
+  color: oklch(0.7 0.15 240);
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+  font-size: 1.5rem;
+  line-height: 1.5rem;
+}
+
+.neubrutalist-prose strong {
+  @apply font-black;
+}
+
+.neubrutalist-prose a {
+  @apply font-semibold underline decoration-2;
+  text-decoration-color: oklch(0.2 0 0);
+}
+
+.neubrutalist-prose a:hover {
+  @apply bg-yellow-200 px-1;
+}
+
