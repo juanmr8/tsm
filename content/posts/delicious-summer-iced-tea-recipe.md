@@ -2,6 +2,7 @@
 title: "Delicious Summer Iced Tea Recipe"
 date: "2021-05-14"
 slug: "delicious-summer-iced-tea-recipe"
+image: "/images/posts/Iced-tea-recipe.jpg"
 ---
 
 ## Ingredients

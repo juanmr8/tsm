@@ -2,6 +2,7 @@
 title: "Red White and Sparkling Blueberry Punch Recipe"
 date: "2021-06-29"
 slug: "red-white-sparkling-punch"
+image: "/images/posts/blueberry-punch.jpg"
 ---
 
 ## Ingredients

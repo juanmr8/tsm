@@ -2,6 +2,7 @@
 title: "Apple Pie Recipe: Apple-y Goodness in Every Bite"
 date: "2021-04-16"
 slug: "apple-pie-recipe-apple-y-goodness-in-every-bite"
+image: "/images/posts/apple-pie-recipe.jpg"
 ---
 
 ## Ingredients

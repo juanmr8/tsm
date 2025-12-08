@@ -2,6 +2,7 @@
 title: "A Homemade Vegan Hotdog that will conquer even meat lovers"
 date: "2021-01-21"
 slug: "a-homemade-vegan-hotdog-that-will-conquer-even-meat-lovers"
+image: "/images/posts/vegan-hotdog.jpg"
 ---
 
 ## Ingredients

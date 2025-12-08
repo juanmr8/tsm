@@ -5,6 +5,7 @@ import { remark } from 'remark';
 import html from 'remark-html';
 
 const postsDirectory = path.join(process.cwd(), 'content/posts');
+const FALLBACK_IMAGE = '/images/posts/jello-shots.jpg';
 
 export interface PostMetadata {
   title: string;
@@ -35,7 +36,7 @@ export function getAllPosts(): PostMetadata[] {
         title: data.title,
         date: data.date,
         slug: data.slug || fileName.replace(/\.md$/, ''),
-        image: data.image,
+        image: data.image || FALLBACK_IMAGE,
         author: 'michelle',
       } as PostMetadata;
     });
@@ -93,7 +94,7 @@ export async function getPostBySlug(slug: string): Promise<Post | null> {
     title: data.title,
     date: data.date,
     slug: data.slug || slug,
-    image: data.image,
+    image: data.image || FALLBACK_IMAGE,
     author: 'michelle',
     content: contentHtml,
   };

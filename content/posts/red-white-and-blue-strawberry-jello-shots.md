@@ -2,6 +2,7 @@
 title: "Red White and Blue Strawberry Jello Shots"
 date: "2021-07-02"
 slug: "red-white-and-blue-strawberry-jello-shots"
+image: "/images/posts/popswhite-4thjuly.jpg"
 ---
 
 ## Ingredients

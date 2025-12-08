@@ -2,6 +2,7 @@
 title: "Yummy Caramel Apple Jello Shot Squares"
 date: "2021-10-27"
 slug: "yummy-caramel-apple-jello-shot-squares"
+image: "/images/posts/apple-jello-shots.jpg"
 ---
 
 ## Ingredients

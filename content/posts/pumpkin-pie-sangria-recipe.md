@@ -2,6 +2,7 @@
 title: "Pumpkin Pie Sangria Recipe"
 date: "2021-10-27"
 slug: "pumpkin-pie-sangria-recipe"
+image: "/images/posts/pumpkinpie-sangria.jpg"
 ---
 
 ## Ingredients

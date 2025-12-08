@@ -2,6 +2,7 @@
 title: "Candy Corn Jello Shots"
 date: "2021-01-28"
 slug: "candy-corn-jello-shots-recipe"
+image: "/images/posts/candy-corn-jello-shots.jpg"
 ---
 
 ## Ingredients

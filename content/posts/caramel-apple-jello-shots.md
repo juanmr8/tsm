@@ -2,6 +2,7 @@
 title: "Caramel Apple Jello Shots"
 date: "2021-02-10"
 slug: "caramel-apple-jello-shots"
+image: "/images/posts/caramel-apple-jello-shots.jpg"
 ---
 
 ## Ingredients
